@@ -4,11 +4,11 @@ importScripts('https://www.gstatic.com/firebasejs/8.2.4/firebase-messaging.js');
 // https://github.com/react-boilerplate/react-boilerplate/issues/2952
 const firebaseConfig = {
     apiKey: "REMOVIDO",
-    authDomain: "aula-push-notification.firebaseapp.com",
-    projectId: "aula-push-notification",
-    storageBucket: "aula-push-notification.appspot.com",
-    messagingSenderId: "319398694618",
-    appId: "1:319398694618:web:4f14591cd24a61245adfe3"
+    authDomain: "aula-push-bds.firebaseapp.com",
+    projectId: "aula-push-bds",
+    storageBucket: "aula-push-bds.appspot.com",
+    messagingSenderId: "910401698613",
+    appId: "1:910401698613:web:1857d9926d2a819ca4ea7c"
 };
 
 firebase.initializeApp(firebaseConfig);
